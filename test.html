@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Экспертные системы — Тест</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #0a0a2a, #1a0033);
+        color: #fff;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #b266ff;
+        text-shadow: 0 0 10px #ff66cc;
+    }
+    .question {
+        background: rgba(255,255,255,0.05);
+        border-left: 4px solid #ff66cc;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+    label {
+        display: block;
+        margin: 5px 0;
+        cursor: pointer;
+    }
+    input[type="radio"] {
+        accent-color: #ff66cc;
+    }
+    button {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 30px;
+        background: #b266ff;
+        border: none;
+        border-radius: 25px;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+        box-shadow: 0 0 15px #ff66cc;
+    }
+    button:hover {
+        background: #ff66cc;
+    }
+    #result {
+        text-align: center;
+        font-size: 20px;
+        margin-top: 20px;
+        color: #66ffcc;
+        text-shadow: 0 0 10px #66ffcc;
+    }
+</style>
+</head>
+<body>
+
+<h1>Экспертные системы пәні бойынша тест</h1>
+
+<form id="quiz">
+
+<!-- 1 -->
+<div class="question">
+<p>1. Эксперттік жүйе дегеніміз не?</p>
+<label><input type="radio" name="q1" value="0"> Мәліметтер базасы</label>
+<label><input type="radio" name="q1" value="1"> Мамандардың білімін қолданатын жүйе</label>
+<label><input type="radio" name="q1" value="0"> Операциялық жүйе</label>
+</div>
+
+<!-- 2 -->
+<div class="question">
+<p>2. Білімді ұсыну дегеніміз не?</p>
+<label><input type="radio" name="q2" value="1"> Білімді формалды түрде сипаттау</label>
+<label><input type="radio" name="q2" value="0"> Программаны компиляциялау</label>
+<label><input type="radio" name="q2" value="0"> Деректерді сақтау</label>
+</div>
+
+<!-- 3 -->
+<div class="question">
+<p>3. Фреймдік модель негізделеді:</p>
+<label><input type="radio" name="q3" value="0"> Формулаларға</label>
+<label><input type="radio" name="q3" value="1"> Объектілер мен олардың қасиеттеріне</label>
+<label><input type="radio" name="q3" value="0"> Кестелерге</label>
+</div>
+
+<!-- 4 -->
+<div class="question">
+<p>4. Фреймнің негізгі элементі:</p>
+<label><input type="radio" name="q4" value="1"> Слот</label>
+<label><input type="radio" name="q4" value="0"> Процесс</label>
+<label><input type="radio" name="q4" value="0"> Функция</label>
+</div>
+
+<!-- 5 -->
+<div class="question">
+<p>5. Фреймдік модельдің артықшылығы:</p>
+<label><input type="radio" name="q5" value="1"> Көрнекілік</label>
+<label><input type="radio" name="q5" value="0"> Жоғары формалдылық</label>
+<label><input type="radio" name="q5" value="0"> Жылдам компиляция</label>
+</div>
+
+<!-- 6 -->
+<div class="question">
+<p>6. Логикалық модель негізделеді:</p>
+<label><input type="radio" name="q6" value="1"> Математикалық логикаға</label>
+<label><input type="radio" name="q6" value="0"> Графикаға</label>
+<label><input type="radio" name="q6" value="0"> Кестелерге</label>
+</div>
+
+<!-- 7 -->
+<div class="question">
+<p>7. Логикалық модельде білім қалай беріледі?</p>
+<label><input type="radio" name="q7" value="1"> Фактілер мен ережелер арқылы</label>
+<label><input type="radio" name="q7" value="0"> Суреттер арқылы</label>
+<label><input type="radio" name="q7" value="0"> Диаграммалар арқылы</label>
+</div>
+
+<!-- 8 -->
+<div class="question">
+<p>8. IF–THEN конструкциясы бұл:</p>
+<label><input type="radio" name="q8" value="1"> Логикалық ереже</label>
+<label><input type="radio" name="q8" value="0"> Цикл</label>
+<label><input type="radio" name="q8" value="0"> Класс</label>
+</div>
+
+<!-- 9 -->
+<div class="question">
+<p>9. Қай модель формалдырақ?</p>
+<label><input type="radio" name="q9" value="0"> Фреймдік</label>
+<label><input type="radio" name="q9" value="1"> Логикалық</label>
+<label><input type="radio" name="q9" value="0"> Семантикалық</label>
+</div>
+
+<!-- 10 -->
+<div class="question">
+<p>10. Фреймдер арасында қолданылатын байланыс:</p>
+<label><input type="radio" name="q10" value="1"> Мұрагерлік</label>
+<label><input type="radio" name="q10" value="0"> Итерация</label>
+<label><input type="radio" name="q10" value="0"> Компиляция</label>
+</div>
+
+<!-- 11 -->
+<div class="question">
+<p>11. Эксперттік жүйенің негізгі мақсаты:</p>
+<label><input type="radio" name="q11" value="1"> Шешім қабылдауға көмектесу</label>
+<label><input type="radio" name="q11" value="0"> Файл сақтау</label>
+<label><input type="radio" name="q11" value="0"> Желіні басқару</label>
+</div>
+
+<!-- 12 -->
+<div class="question">
+<p>12. Логикалық модельдің кемшілігі:</p>
+<label><input type="radio" name="q12" value="1"> Қиын құрылым</label>
+<label><input type="radio" name="q12" value="0"> Көрнекі емес</label>
+<label><input type="radio" name="q12" value="0"> Мәлімет сақтай алмайды</label>
+</div>
+
+<!-- 13 -->
+<div class="question">
+<p>13. Фреймдік модель қай жүйелерге ыңғайлы?</p>
+<label><input type="radio" name="q13" value="1"> Күрделі объектілерге</label>
+<label><input type="radio" name="q13" value="0"> Тек сандық есептерге</label>
+<label><input type="radio" name="q13" value="0"> Графикалық редакторларға</label>
+</div>
+
+<!-- 14 -->
+<div class="question">
+<p>14. Білім базасы дегеніміз:</p>
+<label><input type="radio" name="q14" value="1"> Жүйенің білімдер жиынтығы</label>
+<label><input type="radio" name="q14" value="0"> Интерфейс</label>
+<label><input type="radio" name="q14" value="0"> Процессор</label>
+</div>
+
+<!-- 15 -->
+<div class="question">
+<p>15. Көп жағдайда қандай тәсіл тиімді?</p>
+<label><input type="radio" name="q15" value="1"> Бірнеше модельді бірге қолдану</label>
+<label><input type="radio" name="q15" value="0"> Тек фреймдік</label>
+<label><input type="radio" name="q15" value="0"> Тек логикалық</label>
+</div>
+
+<button type="button" onclick="checkTest()">Нәтижені көру</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+function checkTest() {
+    let score = 0;
+    for (let i = 1; i <= 15; i++) {
+        let q = document.querySelector(`input[name="q${i}"]:checked`);
+        if (q) score += parseInt(q.value);
+    }
+    document.getElementById("result").innerText =
+        `Сіздің нәтижеңіз: ${score} / 15`;
+}
+</script>
+
+</body>
+</html>
